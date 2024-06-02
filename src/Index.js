@@ -14,12 +14,18 @@
     let timeElement = document.querySelector("#time");
     let date = new Date(response.data.time * 1000);
     timeElement.innerHTML =formatDate(date);
+    let emojiElement =document.querySelector("#emoji");
+     emojiElement.innerHTML =`<img src="${response.data.condition.icon_url}" class="temperature-emoji"/>`;
+   
  }
  function formatDate(date) {
    let minutes = date.getMinutes();
    let hours = date.getHours();
    let days =["Sunday","Monday","Tuesaday","Wednesday","Thursday","Friday","Saturday"];
  let day= days[date.getDay()];
+ if(minutes<10){
+   minutes = `0${minutes}`;
+ }
  return `${day} ${hours}:${minutes}`;
  
  }
