@@ -77,6 +77,7 @@ a{color:rgb(85, 88, 218);
 br{color: #000;}
 .weather-forecast{
         margin-top: 20px;
+        margin-bottom: 20px;
         text-align: center;
         color: #000;
         display: flex;
@@ -90,7 +91,17 @@ br{color: #000;}
 font-size: 13px;
 
 }
+.weather-forecast-icon{
+        width: 88px;
+        height: 88px;
+        margin: 0 auto;
+        display: block;
+}
+.maximum-temperature{
+        font-weight: bold;
+}
 
 .minimum-temperature{
 opacity: 0.6;
+margin-left: 15px;
 }
