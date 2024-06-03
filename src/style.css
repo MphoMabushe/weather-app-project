@@ -75,3 +75,21 @@ a{color:rgb(85, 88, 218);
         justify-content: space-between;
 }
 br{color: #000;}
+.weather-forecast{
+        margin-top: 20px;
+        text-align: center;
+        color: #000;
+        margin-bottom: 20px;
+}
+.weather-forecast-date{
+        font-size: 16px;
+        opacity: 0.5;
+}
+.weather-forcast-temperature{
+font-size: 13px;
+
+}
+
+.minimum-temperature{
+opacity: 0.6;
+}

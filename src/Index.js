@@ -15,7 +15,7 @@
     let date = new Date(response.data.time * 1000);
     timeElement.innerHTML =formatDate(date);
     let emojiElement =document.querySelector("#emoji");
-     emojiElement.innerHTML =`<img src="${response.data.condition.icon_url}" class="temperature-emoji"/>`;
+     emojiElement.innerHTML =`<img src="${response.data.condition.icon_url}" class="temperature-emoji"/> `;
    
  }
  function formatDate(date) {
