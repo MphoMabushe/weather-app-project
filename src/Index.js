@@ -22,7 +22,7 @@
  function formatDate(date) {
    let minutes = date.getMinutes();
    let hours = date.getHours();
-   let days =["Sunday","Monday","Tuesaday","Wednesday","Thursday","Friday","Saturday"];
+   let days =["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
  let day= days[date.getDay()];
  if(minutes<10){
    minutes = `0${minutes}`;
@@ -48,7 +48,7 @@ searchFormElement.addEventListener("submit",buttonSearchSubmit);
 
 function formatDay(timestamp) {
   let date =new Date(timestamp*1000);
-  let days = ["Sun","Sun","Mon","Tues","Wed","Thur","Fri","Sat"];
+  let days = ["Sun","Sun","Mon","Tues","Wed","Thu","Fri","Sat"];
   return days[date.getDate()];
 }
 
