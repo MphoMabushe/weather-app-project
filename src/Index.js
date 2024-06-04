@@ -48,12 +48,12 @@ searchFormElement.addEventListener("submit",buttonSearchSubmit);
 
 function formatDay(timestamp) {
   let date =new Date(timestamp*1000);
-  let days = ["Sun","Sun","Mon","Tues","Wed","Thu","Fri","Sat"];
-  return days[date.getDate()];
+  let days = ["Sun","Mon","Tues","Wed","Thu","Fri","Sat"];
+  return days[date.getDay()];
 }
 
 function displayForecast(response) {
-  console.log(response.data)
+  console.log(response.data);
 let forecastElement =document.querySelector("#forecast");
 let forecastHtml="";
 response.data.daily.forEach(function (day,index) {
@@ -66,10 +66,10 @@ forecastHtml= forecastHtml+
             ${formatDay(day.time)}
         </div>
         <div>
-        <img src="${day.condition.icon_url}" alt="" class"weather-forecast-icon">
+        <img src="${day.condition.icon_url}" alt="" class="weather-forecast-icon">
         </div>
         <div class="weather-forecast-temperature">
-        <span class="minimum-temperature"><strong>${Math.round(day.temperature.maximum)}°</strong></span><span class="minimum-temperature"> ${Math.round(day.temperature.minimum)}°</span>
+        <span class="minimum-temperature"><strong>${Math.round(day.temperature.maximum)}°</strong></span><span class="minimum-temperature">${Math.round(day.temperature.minimum)}°</span>
         </div>
     </div>
 </div>
