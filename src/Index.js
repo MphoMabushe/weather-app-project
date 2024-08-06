@@ -53,7 +53,6 @@ function formatDay(timestamp) {
 }
 
 function displayForecast(response) {
-  console.log(response.data);
 let forecastElement =document.querySelector("#forecast");
 let forecastHtml="";
 response.data.daily.forEach(function (day,index) {
